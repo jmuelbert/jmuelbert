@@ -21,10 +21,8 @@ I follow a clear set of guidelines to ensure efficient and maintainable results:
 ---
 
 ### 🌐 Portfolio & Projects
-You can find my work and technical notes on my personal website:
-<!-- 👉 **[Visit my Portfolio](https://jmuelbert.github.io)** -->
-
+My technical notes and portfolio will be available soon:
+👉 **[Portfolio coming soon...]**
+<!-- [Visit my Portfolio](https://jmuelbert.github.io) 
 ---
-
-### 📊 GitHub Activity
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=jmuelbert&show_icons=true&theme=dark)
+-->
