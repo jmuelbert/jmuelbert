@@ -21,8 +21,7 @@ I follow a clear set of guidelines to ensure efficient and maintainable results:
 ---
 
 ### 🌐 Portfolio & Projects
-My technical notes and portfolio will be available soon:
-👉 **[Portfolio coming soon...]**
-<!-- [Visit my Portfolio](https://jmuelbert.github.io) 
+Explore my technical notes, project standards, and workflows:
+👉 **[Visit my Portfolio](https://jmuelbert.github.io)**
+
 ---
--->
