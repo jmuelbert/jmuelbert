@@ -22,7 +22,7 @@ I follow a clear set of guidelines to ensure efficient and maintainable results:
 
 ### 🌐 Portfolio & Projects
 You can find my work and technical notes on my personal website:
-👉 **[Visit my Portfolio](https://jmuelbert.github.io)**
+<!-- 👉 **[Visit my Portfolio](https://jmuelbert.github.io)** -->
 
 ---
 
